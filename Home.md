@@ -11,6 +11,6 @@ mysql> grant all privileges on *.* to ユーザー名@"192.168.33.11" identified
 4. 各ツールなどから接続する。  
 Host：192.168.33.11   
 Port：3306  
-User:ユーザー名 
+User:ユーザー名  
 Pass:パスワード  
 DB:MySQL  
